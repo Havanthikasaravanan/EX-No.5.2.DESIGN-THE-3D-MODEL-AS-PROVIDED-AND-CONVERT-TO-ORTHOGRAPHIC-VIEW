@@ -14,15 +14,18 @@ Open Fusion 360 and select file and click new file
 1.draw a rectangle with 30mm width and 30mm heigth
 
 2. draw the extrude with 4mm.
-<img width="1920" height="1080" alt="Screenshot (81)" src="https://github.com/user-attachments/assets/24920011-babd-4205-b2e6-5ae7305b3e6c" />
+   
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f1e79c89-7d31-4548-8cc4-c2761f720bd6" />
+
 
 ### STEP-3: 
 1. Create the sketch using circle, line, trim operations as shown in figure
 2. Apply finish sketch
     
 ### STEP-4:
- Use the extrude option to convert the 2D to 3D.   
-<img width="1920" height="1080" alt="Screenshot (82)" src="https://github.com/user-attachments/assets/77f273bb-59b1-4cf9-b1ce-53cbc6462c6b" />
+ Use the extrude option to convert the 2D to 3D.
+ 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5a358f9-2f2e-4e7c-a5f5-e067daa02db0" />
 
 ### STEP-5:
 
@@ -31,9 +34,11 @@ Switch to drawing mode from design mode
 
 1. Select the base view and position the model to project from base view 
 2. Select the projected view to generate orthographic projections
+   
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot (77)" src="https://github.com/user-attachments/assets/87295d39-8124-4dc4-a803-6bd5388550c1" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b4b346a1-adb6-4f9c-9261-dfa6641f0f76" />
+
 
 ## RESULT:
 
